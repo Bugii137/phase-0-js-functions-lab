@@ -1,0 +1,50 @@
+//tax
+function calculateTax(amount) {
+    let tax = a * (taxpercentage / 100);
+    return tax;
+}
+let finalTax = calculateTax(1000)
+console.log(finalTax)
+
+
+
+
+
+
+
+
+/*
+
+/uppercase
+function convertToUpperCase(text) {
+    return text.toUpperCase;
+}
+
+//maaximum
+function findMaximum(num1,num2) {
+    if(num1 > num2) {
+        return num1;
+    } else {
+        return num2;
+    }
+}
+
+
+//palindrome
+function isPalindrome(word) {
+
+}
+
+//discount prize
+function calculateDiscountedPrice(originalPrize, discountPrice) {
+    let discountAmount = prinicipal * (discountpercentage / 100);
+    let discount = principal - discountAmount;
+    return discount;
+
+}
+
+
+
+// This is required for the test to function properly  
+module.exports = { calculateTax, convertToUpperCase, findMaximum, isPalindrome, calculateDiscountedPrice };
+*/
